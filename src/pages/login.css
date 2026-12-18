@@ -1,0 +1,5 @@
+.lg { min-height: 100vh; display: grid; place-items: center; padding: 1.5rem; background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 60%), var(--bg); }
+.lg-card { width: min(420px, 100%); display: grid; gap: 1.1rem; padding: 2.4rem 2rem; border-color: color-mix(in srgb, var(--accent) 40%, transparent); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6); }
+.lg-card h1 { margin: 0; font: 500 2.4rem/1 var(--serif); }
+.lg-hint { margin: 0; font-size: 0.8rem; text-align: center; }
+.lg-back { text-align: center; font-size: 0.85rem; min-height: 44px; display: grid; place-items: center; }

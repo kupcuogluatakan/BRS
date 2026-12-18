@@ -1,0 +1,19 @@
+.snav { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background .4s var(--ease), border-color .4s; border-bottom: 1px solid transparent; }
+.snav.solid, .snav.open { background: rgba(10,10,10,.72); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-color: var(--line); }
+.snav-in { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 1rem; }
+.snav-brand { font: 500 1.6rem/1 var(--serif); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); min-height: 44px; display: inline-flex; align-items: center; }
+.snav-links { display: flex; align-items: center; gap: 1.6rem; }
+.snav-links > a:not(.btn) { font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; min-height: 44px; display: inline-flex; align-items: center; color: var(--fg); position: relative; }
+.snav-links > a:not(.btn)::after { content: ''; position: absolute; left: 0; right: 0; bottom: 8px; height: 1px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
+.snav-links > a:not(.btn):hover::after { transform: scaleX(1); }
+.snav-burger { display: none; width: 44px; height: 44px; background: none; border: 1px solid var(--line); flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+.snav-burger span { width: 20px; height: 1px; background: var(--accent); transition: transform .3s var(--ease), opacity .3s; }
+.snav.open .snav-burger span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.snav.open .snav-burger span:nth-child(2) { opacity: 0; }
+.snav.open .snav-burger span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+@media (max-width: 860px) {
+  .snav-burger { display: inline-flex; }
+  .snav-links { display: none; position: absolute; top: 72px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: .4rem; padding: 1.2rem 1.5rem 1.8rem; background: rgba(10,10,10,.96); border-bottom: 1px solid var(--line); }
+  .snav.open .snav-links { display: flex; }
+  .snav-links > a:not(.btn) { justify-content: center; }
+}
